@@ -1,6 +1,6 @@
 import torch
 import torch.nn as nn
-from typing import Tuple, Dict, Any, Optional
+from typing import List, Tuple, Dict, Any, Optional
 from torchdiffeq import odeint_adjoint, odeint
 
 
